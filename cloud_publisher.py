@@ -51,8 +51,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE_PATH = os.environ.get("QUEUE_PATH") or os.path.join(HERE, "queue.json")
 # ---------- account lock: the only Instagram account this publisher may post to ----------
 EXPECTED_USERNAME = "gamingatitspeak"  # without "@"; the Gaming At Its Peak page
-EXPECTED_IG_ID = ""  # Instagram's own id for @gamingatitspeak; fill in after the first passing check
-LOCKED_ACCOUNT_ID = ""  # Composio connected_account_id of @gamingatitspeak; fill in after the first passing check
+EXPECTED_IG_ID = "29414803438142324"  # Instagram's own id for @gamingatitspeak (checked 2026-12-24)
+LOCKED_ACCOUNT_ID = "ca_VQX-HHZ1-l15"  # Composio connected_account_id of @gamingatitspeak (GitHub check, 2026-12-24)
 FORBIDDEN_USERNAMES = {"gtainsidertips", "hanniesaysx", "peakgamingevents", "peakpopculturee", "mrbjewellerss", "fillmylife._"}
 FORBIDDEN_IG_IDS = {"29491675417162989", "29698363816464951", "30651278214466705", "29558879280438127", "40690279507286316"}
 IG_USER_ID = ""                       # set by verify_account() from Instagram's own answer
